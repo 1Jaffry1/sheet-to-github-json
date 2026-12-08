@@ -207,7 +207,7 @@
   "tpm7_q3_hint_no": "As an obligatory precaution, you must remove the impurity.",
   "tpm8_title": "Checklist",
   "tpm8_text1": "Circumcision is not required for a non-discerning child (ṣabī ghayr mumayyiz) whose guardian performs tawaf on his behalf; rather, it is recommended as a precaution.",
-  "tpm8_warning1": "However, for a non-discerning child who performs tawaf himself, circumcision is required (the full ruling should be completed via inquiry/istiftā’).",
+  "tpm8_warning1": "",
   "tpm8_text2": "Circumcision is obligatory; the tawaf of an uncircumcised person is not valid.",
   "tpm8_warning2": "",
   "tpm8_submit_text": "Circumcision Has Been Performed",
