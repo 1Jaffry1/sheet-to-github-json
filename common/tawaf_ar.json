@@ -297,8 +297,8 @@
   "tawaf_nisaa_intention_text_proxy": "أطوف طواف النساء نيابة قربةً إلى الله",
   "tawaf_nisaa_prayer_intention_self": "ينوي: «أصلي صلاة طواف النساء عن نفسي قربةً إلى الله»",
   "tawaf_nisaa_prayer_intention_proxy": "ينوي: «أصلي صلاة طواف النساء نيابة قربةً إلى الله»",
-  "tmain_p19_optional_intro": "",
-  "tmain_p19_optional_q_stop": "",
+  "tmain_p19_optional_intro": "المقصود بحال الاختيار أن تكون قادرًا على الطواف مشيًا، ومع ذلك ترغب في استخدام كرسيّ متحرّك. ويجب أن يكون إيقاف الكرسي بيدك أنت، فلا يكفي أن تطلب من قائد الكرسي أو من شخص آخر إيقافه.\nوذلك لأنّ الشرط هو أن يصدق عليك أنّك «تطوف بنفسك»، لا أنّ «غيرك يطوف بك».",
+  "tmain_p19_optional_q_stop": "إيقاف الكرسي المتحرّك بيدي",
   "tmain_p19_optional_q_ground": "",
   "tmain_p19_optional_cannot": "",
   "tmain_p19_previous": ""
