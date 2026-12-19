@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19T09:34:58.188Z",
+  "version": "2026-12-19T09:35:14.342Z",
   "sheets": {
     "seestani": {
       "prefix": "seestani",
@@ -156,13 +156,15 @@
         "en",
         "fa",
         "ur",
-        "ar"
+        "ar",
+        "sin"
       ],
       "files": [
         "common/taqsir_en.json",
         "common/taqsir_fa.json",
         "common/taqsir_ur.json",
-        "common/taqsir_ar.json"
+        "common/taqsir_ar.json",
+        "common/taqsir_sin.json"
       ]
     },
     "tawaf": {
