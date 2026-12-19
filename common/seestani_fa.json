@@ -6,11 +6,11 @@
   "understood_btn": "فھمیدم",
   "app_does_what": "این برنامه شما را گام به گام در طول عمره مفرده راهنمایی می‌کند",
   "note_for_makkah_reisdents": "توجه: این برنامه برای ساکنان مکه یا حومهٔ آن در نظر گرفته نشده است.",
-  "read_terms_and_conditions": "",
-  "additional_info": "",
-  "non_baligh_accompanying_text": "",
+  "read_terms_and_conditions": "شرایط و ضوابط را خوانده و فهمیده‌ام.",
+  "additional_info": "اطلاعات تکمیلی",
+  "non_baligh_accompanying_text": "آیا فرد نابالغی همراه شماست که می‌خواهید او هم عمره به‌جا آورد؟",
   "immature": "نابالغ",
-  "maturity": "بالغ؟",
-  "mumayyiz_def": "",
-  "network_error": "خطا در اتصال به شبکه"
+  "maturity": "آیا بالغ هستید؟",
+  "mumayyiz_def": "ممیّز کسی است که درست را از نادرست تشخیص می‌دهد. غیرممیّز کسی است که هنوز این توانایی را پیدا نکرده است.",
+  "network_error": "خطای شبکه"
 }
