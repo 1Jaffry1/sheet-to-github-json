@@ -53,5 +53,6 @@
   "kaffarah_kind_camel": "جمل",
   "kaffarah_kind_cow": "بقرة",
   "kaffarah_kind_goat": "شاة",
-  "kaffarah_kind_food": "طعام (مُد)"
+  "kaffarah_kind_food": "طعام (مُد)",
+  "period_status_label": ""
 }
