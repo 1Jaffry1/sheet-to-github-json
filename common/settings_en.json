@@ -13,6 +13,7 @@
   "reset_mighat_warning": "By changing the checkpoint, all your progress will be reset. Are you sure?",
   "change-mighat": "Change Miqat",
   "font_size": "Font size",
+  "font_size_xsmall": "Extra small",
   "font_size_small": "Small",
   "font_size_medium": "Medium",
   "font_size_large": "Large",
