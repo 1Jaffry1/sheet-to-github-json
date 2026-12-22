@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22T20:22:43.808Z",
+  "version": "2026-12-22T20:31:34.901Z",
   "sheets": {
     "seestani": {
       "prefix": "seestani",
@@ -26,13 +26,11 @@
       "folder": "common",
       "langs": [
         "ur",
-        "fa",
-        "ur"
+        "fa"
       ],
       "files": [
         "common/turook_ur.json",
-        "common/turook_fa.json",
-        "common/turook_ur.json"
+        "common/turook_fa.json"
       ]
     },
     "Copy of turook - dec 22 before bullet changes": {
