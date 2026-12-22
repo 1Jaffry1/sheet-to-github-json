@@ -30,5 +30,6 @@
   "settings_section_home": "Home",
   "settings_section_pilgrim": "Pilgrim info",
   "training_mode": "Training Mode",
-  "training_mode_text": "Have access to all of the stages and explore them before actually starting your journey."
+  "training_mode_text": "Have access to all of the stages and explore them before actually starting your journey.",
+  "return_home": ""
 }
