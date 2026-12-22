@@ -28,5 +28,7 @@
   "settings_section_profile": "الملف الشخصي",
   "settings_section_display": "العرض",
   "settings_section_home": "الرئيسية",
-  "settings_section_pilgrim": "معلومات الزائر"
+  "settings_section_pilgrim": "معلومات الزائر",
+  "training_mode": "",
+  "training_mode_text": ""
 }

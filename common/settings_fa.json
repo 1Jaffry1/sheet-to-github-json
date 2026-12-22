@@ -28,5 +28,7 @@
   "settings_section_profile": "پروفایل",
   "settings_section_display": "نمایش",
   "settings_section_home": "خانه",
-  "settings_section_pilgrim": "اطلاعات زائر"
+  "settings_section_pilgrim": "اطلاعات زائر",
+  "training_mode": "",
+  "training_mode_text": ""
 }

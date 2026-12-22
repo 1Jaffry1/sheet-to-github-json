@@ -13,7 +13,7 @@
   "reset_mighat_warning": "ميقات تبديل ڪرڻ سان انجام ڏنا ویا تمام مراحل ختم ٿي ويندا، ڇا اوهان واقعي ائين ڪرڻ چاهيو ٿا؟",
   "change-mighat": "ميقات تبديل ڪريو",
   "font_size": "فونٽ جي سائز",
-  "font_size_xsmall": "",
+  "font_size_xsmall": "تمام ننڍو",
   "font_size_small": "ننڍو",
   "font_size_medium": "وچولو",
   "font_size_large": "وڏو",
@@ -28,5 +28,7 @@
   "settings_section_profile": "پروفائل",
   "settings_section_display": "ڊسپلي",
   "settings_section_home": "مُک صفحو",
-  "settings_section_pilgrim": "زائر بابت معلومات"
+  "settings_section_pilgrim": "زائر بابت معلومات",
+  "training_mode": "",
+  "training_mode_text": ""
 }
