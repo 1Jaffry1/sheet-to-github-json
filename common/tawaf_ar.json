@@ -101,8 +101,6 @@
   "tmain_p18_modal1_q": "",
   "tmain_p18_modal2_text1": "يجب ألا يكون طوافك في طابق أعلى من جدار الكعبة المشرفة.",
   "tmain_p18_modal2_q": "",
-  "tmain_p19_optional_q_ground_male": "",
-  "tmain_p19_optional_q_ground_female": "",
   "tmain_p19_title": "الكرسي المتحرك وما شابهه",
   "tmain_p19_usecase_text1": "حالة استخدام الكرسي المتحرك (العربۃ):",
   "tmain_p19_usecase1": "اختیاراً",
@@ -302,6 +300,8 @@
   "tmain_p19_optional_intro": "المقصود بحال الاختيار أن تكون قادرًا على الطواف مشيًا، ومع ذلك ترغب في استخدام كرسيّ متحرّك. ويجب أن يكون إيقاف الكرسي بيدك أنت، فلا يكفي أن تطلب من قائد الكرسي أو من شخص آخر إيقافه.\nوذلك لأنّ الشرط هو أن يصدق عليك أنّك «تطوف بنفسك»، لا أنّ «غيرك يطوف بك».",
   "tmain_p19_optional_q_stop": "إيقاف الكرسي المتحرّك بيدي",
   "tmain_p19_optional_q_ground": "سأطوف في الطابق الأرضي (السفلي)",
+  "tmain_p19_optional_q_ground_male": "",
+  "tmain_p19_optional_q_ground_female": "",
   "tmain_p19_optional_cannot": "لا يمكنك الطواف باستخدام كرسيّ متحرّك",
   "tmain_p19_previous": "السابق"
 }

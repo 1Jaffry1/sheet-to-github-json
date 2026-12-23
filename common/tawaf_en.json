@@ -101,8 +101,6 @@
   "tmain_p18_modal1_q": "Is Performing Tawaf by Proxy Required?",
   "tmain_p18_modal2_text1": "Your Tawaf must not be performed on a floor higher than the walls of the Kaaba.",
   "tmain_p18_modal2_q": "Is a Proxy Required?",
-  "tmain_p19_optional_q_ground_male": "",
-  "tmain_p19_optional_q_ground_female": "",
   "tmain_p19_title": "Wheelchair or Similar Means",
   "tmain_p19_usecase_text1": "Circumstances of Wheelchair Use:",
   "tmain_p19_usecase1": "By Choice",
@@ -302,6 +300,8 @@
   "tmain_p19_optional_intro": "Being able to choose means that you are able to perform tawaf on foot but wish to use a wheelchair. You must be able to stop the wheelchair yourself. Asking the wheelchair operator or another person to stop it is insufficient.\nThe requirement is that you can properly be described as “performing tawaf yourself” rather than “being taken around by someone else.”\n",
   "tmain_p19_optional_q_stop": "I can stop the wheelchair myself",
   "tmain_p19_optional_q_ground": "I will perform tawaf on the ground floor (lower level)",
+  "tmain_p19_optional_q_ground_male": "",
+  "tmain_p19_optional_q_ground_female": "",
   "tmain_p19_optional_cannot": "You cannot perform tawaf in a wheelchair",
   "tmain_p19_previous": "Previous"
 }
