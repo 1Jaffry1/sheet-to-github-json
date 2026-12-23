@@ -101,6 +101,8 @@
   "tmain_p18_modal1_q": "وظیفه نیابت است یا خیر؟",
   "tmain_p18_modal2_text1": "طواف شما نباید در طبقه‌ای بالاتر از دیوار خانه کعبه باشد",
   "tmain_p18_modal2_q": "وظیفه، نیابت است یا خیر؟",
+  "tmain_p19_optional_q_ground_male": "",
+  "tmain_p19_optional_q_ground_female": "",
   "tmain_p19_title": "ویلچر و مانند آن",
   "tmain_p19_usecase_text1": "وضعیت استفاده از ویلچر:",
   "tmain_p19_usecase1": "اختیاری",
