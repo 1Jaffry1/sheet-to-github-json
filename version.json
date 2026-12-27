@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-27T08:33:29.622Z",
+  "version": "2026-12-27T08:34:10.197Z",
   "sheets": {
     "seestani": {
       "prefix": "seestani",
@@ -31,6 +31,18 @@
       "files": [
         "common/turook_ur.json",
         "common/turook_fa.json"
+      ]
+    },
+    "Copy of turook 1": {
+      "prefix": "copy_of_turook_1",
+      "folder": "common",
+      "langs": [
+        "ur",
+        "fa"
+      ],
+      "files": [
+        "common/copy_of_turook_1_ur.json",
+        "common/copy_of_turook_1_fa.json"
       ]
     },
     "Copy of turook - dec 22 before bullet changes": {
