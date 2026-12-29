@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-29T01:22:27.355Z",
+  "version": "2026-12-29T01:41:40.370Z",
   "sheets": {
     "seestani": {
       "prefix": "seestani",
@@ -33,26 +33,16 @@
         "common/turook_fa.json"
       ]
     },
-    "Copy of turook 1": {
-      "prefix": "copy_of_turook_1",
+    "Copy of turook": {
+      "prefix": "copy_of_turook",
       "folder": "common",
       "langs": [
         "ur",
         "fa"
       ],
       "files": [
-        "common/copy_of_turook_1_ur.json",
-        "common/copy_of_turook_1_fa.json"
-      ]
-    },
-    "Copy of turook - dec 22 before bullet changes": {
-      "prefix": "copy_of_turook_-_dec_22_before_bullet_changes",
-      "folder": "common",
-      "langs": [
-        "ur"
-      ],
-      "files": [
-        "common/copy_of_turook_-_dec_22_before_bullet_changes_ur.json"
+        "common/copy_of_turook_ur.json",
+        "common/copy_of_turook_fa.json"
       ]
     },
     "login": {
