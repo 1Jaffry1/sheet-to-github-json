@@ -107,7 +107,7 @@
   "tk_f3_p2_some": "<none>",
   "tk_f3_p2_some_h": "<none>",
   "tk_f3_p3_none": "<none>",
-  "tk_f3_p3_not_ok": "<bold>بنابر احتیاط واجب جائز نہیں ہے۔</bold>",
+  "tk_f3_p3_not_ok": "<bold>بنابر احتیاط واجب جائز نہیں ہے۔</bold>\n<bold>اور اس پر کوئی کفارہ نہیں ہے</bold>",
   "tk_f3_title": "نکاح کرنا یا اس میں حاضر ہونا",
   "tk_f4_consent_kaffara_h": "<bold>کفارہ:</bold>",
   "tk_f4_heading": "<bold>طوافِ نساء کی نماز ادا کرنے سے پہلے ہمبستری کرنا حرام ہے، چاہے کسی بھی طریقے سے ہو۔</bold>",
