@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-29T09:49:47.678Z",
+  "version": "2026-12-29T10:04:51.537Z",
   "sheets": {
     "seestani": {
       "prefix": "seestani",
@@ -26,11 +26,13 @@
       "folder": "common",
       "langs": [
         "ur",
-        "fa"
+        "fa",
+        "حذف کیا ہوا متن"
       ],
       "files": [
         "common/turook_ur.json",
-        "common/turook_fa.json"
+        "common/turook_fa.json",
+        "common/turook_حذف کیا ہوا متن.json"
       ]
     },
     "Copy of turook dec 28 before bold tags": {
