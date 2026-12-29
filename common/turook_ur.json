@@ -127,7 +127,7 @@
   "tk_f4_title": "ہمبستری کرنا",
   "tk_f5_heading": "<bold>مُحرمہ کا حالت احرام میں شوہر کو چومنا جائز نہیں ہے۔</bold>",
   "tk_f5_label": "شوہر کو چومنا",
-  "tk_f5_opt_affection": "",
+  "tk_f5_opt_affection": "<none>",
   "tk_f5_opt_lust": "شہوت سے چومنا",
   "tk_f5_opt_no_lust": "بغیر شہوت کے چومنا",
   "tk_f5_p3_avoid": "<bold>بنابر احتیاط واجب اجتناب کیا جائے۔</bold>",
