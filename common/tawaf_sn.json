@@ -306,5 +306,17 @@
   "tmain_p5_intention_text_self_male": "",
   "tmain_p5_intention_text_self_female": "",
   "tmain_p5_intention_text_proxy_male": "",
-  "tmain_p5_intention_text_proxy_female": ""
+  "tmain_p5_intention_text_proxy_female": "",
+  "tawaf_nisaa_intention_text_self_male": "",
+  "tawaf_nisaa_intention_text_self_female": "",
+  "tawaf_nisaa_intention_text_proxy_male": "",
+  "tawaf_nisaa_intention_text_proxy_female": "",
+  "np13_intention_self_male": "",
+  "np13_intention_self_female": "",
+  "np13_intention_proxy_male": "",
+  "np13_intention_proxy_female": "",
+  "tawaf_nisaa_prayer_intention_self_male": "",
+  "tawaf_nisaa_prayer_intention_self_female": "",
+  "tawaf_nisaa_prayer_intention_proxy_male": "",
+  "tawaf_nisaa_prayer_intention_proxy_female": ""
 }

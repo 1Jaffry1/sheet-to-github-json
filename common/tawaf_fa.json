@@ -306,5 +306,17 @@
   "tmain_p5_intention_text_self_male": "I perform tawaf of my own Umrah Mufradah, seeking nearness to Allah",
   "tmain_p5_intention_text_self_female": "I perform tawaf of my own Umrah Mufradah, seeking nearness to Allah",
   "tmain_p5_intention_text_proxy_male": "I perform tawaf of Umrah Mufradah as a proxy, seeking nearness to Allah",
-  "tmain_p5_intention_text_proxy_female": "I perform tawaf of Umrah Mufradah as a proxy, seeking nearness to Allah"
+  "tmain_p5_intention_text_proxy_female": "I perform tawaf of Umrah Mufradah as a proxy, seeking nearness to Allah",
+  "tawaf_nisaa_intention_text_self_male": "I perform my own Tawaf al-Nisa, seeking nearness to Allah",
+  "tawaf_nisaa_intention_text_self_female": "I perform my own Tawaf al-Nisa, seeking nearness to Allah",
+  "tawaf_nisaa_intention_text_proxy_male": "I perform Tawaf al-Nisa as a proxy, seeking nearness to Allah",
+  "tawaf_nisaa_intention_text_proxy_female": "I perform Tawaf al-Nisa as a proxy, seeking nearness to Allah",
+  "np13_intention_self_male": "Intend: “I pray the tawaf prayer of my own Umrah Mufradah, seeking nearness to Allah”",
+  "np13_intention_self_female": "Intend: “I pray the tawaf prayer of my own Umrah Mufradah, seeking nearness to Allah”",
+  "np13_intention_proxy_male": "Intend: “I pray the tawaf prayer of Umrah Mufradah as a proxy, seeking nearness to Allah”",
+  "np13_intention_proxy_female": "Intend: “I pray the tawaf prayer of Umrah Mufradah as a proxy, seeking nearness to Allah”",
+  "tawaf_nisaa_prayer_intention_self_male": "Intend: “I pray the Tawaf al-Nisa prayer for myself, seeking nearness to Allah”",
+  "tawaf_nisaa_prayer_intention_self_female": "Intend: “I pray the Tawaf al-Nisa prayer for myself, seeking nearness to Allah”",
+  "tawaf_nisaa_prayer_intention_proxy_male": "Intend: “I pray the Tawaf al-Nisa prayer as a proxy, seeking nearness to Allah”",
+  "tawaf_nisaa_prayer_intention_proxy_female": "Intend: “I pray the Tawaf al-Nisa prayer as a proxy, seeking nearness to Allah”"
 }

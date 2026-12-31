@@ -306,5 +306,17 @@
   "tmain_p5_intention_text_self_male": "من طواف عمره مفرده خودم را انجام می‌دهم، قربةً الی‌الله",
   "tmain_p5_intention_text_self_female": "من طواف عمره مفرده خودم را انجام می‌دهم، قربةً الی‌الله",
   "tmain_p5_intention_text_proxy_male": "من طواف عمره مفرده نیابتی را انجام می‌دهم، قربةً الی‌الله",
-  "tmain_p5_intention_text_proxy_female": "من طواف عمره مفرده نیابتی را انجام می‌دهم، قربةً الی‌الله"
+  "tmain_p5_intention_text_proxy_female": "من طواف عمره مفرده نیابتی را انجام می‌دهم، قربةً الی‌الله",
+  "tawaf_nisaa_intention_text_self_male": "من طواف نساء خودم را انجام می‌دهم، قربةً الی‌الله",
+  "tawaf_nisaa_intention_text_self_female": "من طواف نساء خودم را انجام می‌دهم، قربةً الی‌الله",
+  "tawaf_nisaa_intention_text_proxy_male": "من طواف نساء نیابتی را انجام می‌دهم، قربةً الی‌الله",
+  "tawaf_nisaa_intention_text_proxy_female": "من طواف نساء نیابتی را انجام می‌دهم، قربةً الی‌الله",
+  "np13_intention_self_male": "نیت کند: «نماز طواف عمره مفرده خودم را انجام می‌دهم، قربهً الی‌الله»",
+  "np13_intention_self_female": "نیت کند: «نماز طواف عمره مفرده خودم را انجام می‌دهم، قربهً الی‌الله»",
+  "np13_intention_proxy_male": "نیت کند: «نماز طواف عمره مفرده نیابتی را انجام می‌دهم، قربهً الی‌الله»",
+  "np13_intention_proxy_female": "نیت کند: «نماز طواف عمره مفرده نیابتی را انجام می‌دهم، قربهً الی‌الله»",
+  "tawaf_nisaa_prayer_intention_self_male": "نیت کند: «نماز طواف نساء خودم را انجام می‌دهم، قربهً الی‌الله»",
+  "tawaf_nisaa_prayer_intention_self_female": "نیت کند: «نماز طواف نساء خودم را انجام می‌دهم، قربهً الی‌الله»",
+  "tawaf_nisaa_prayer_intention_proxy_male": "نیت کند: «نماز طواف نساء نیابتی را انجام می‌دهم، قربهً الی‌الله»",
+  "tawaf_nisaa_prayer_intention_proxy_female": "نیت کند: «نماز طواف نساء نیابتی را انجام می‌دهم، قربهً الی‌الله»"
 }
