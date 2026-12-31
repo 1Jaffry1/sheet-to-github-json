@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T05:46:44.482Z",
+  "version": "2026-12-31T05:46:49.079Z",
   "sheets": {
     "seestani": {
       "prefix": "seestani",
@@ -27,56 +27,12 @@
       "langs": [
         "ur",
         "fa",
-        "column 1",
-        "column 2",
-        "column 3",
-        "حذف کیا ہوا متن",
-        "column 4",
-        "column 5",
-        "column 6",
-        "column 7",
-        "column 8",
-        "column 9",
-        "column 10",
-        "column 11",
-        "column 12",
-        "column 13",
-        "column 14",
-        "column 15",
-        "column 16",
-        "column 17",
-        "column 18",
-        "column 19",
-        "column 20",
-        "column 21",
-        "column 22"
+        "حذف کیا ہوا متن"
       ],
       "files": [
         "common/turook_ur.json",
         "common/turook_fa.json",
-        "common/turook_column 1.json",
-        "common/turook_column 2.json",
-        "common/turook_column 3.json",
-        "common/turook_حذف کیا ہوا متن.json",
-        "common/turook_column 4.json",
-        "common/turook_column 5.json",
-        "common/turook_column 6.json",
-        "common/turook_column 7.json",
-        "common/turook_column 8.json",
-        "common/turook_column 9.json",
-        "common/turook_column 10.json",
-        "common/turook_column 11.json",
-        "common/turook_column 12.json",
-        "common/turook_column 13.json",
-        "common/turook_column 14.json",
-        "common/turook_column 15.json",
-        "common/turook_column 16.json",
-        "common/turook_column 17.json",
-        "common/turook_column 18.json",
-        "common/turook_column 19.json",
-        "common/turook_column 20.json",
-        "common/turook_column 21.json",
-        "common/turook_column 22.json"
+        "common/turook_حذف کیا ہوا متن.json"
       ]
     },
     "Copy of turook dec 28 before bold tags": {
