@@ -83,5 +83,9 @@
   "sp12_title": "",
   "sp12_ruling_intro": "",
   "sp12_ruling_full_text": "",
-  "sp10_previous": "رجوع"
+  "sp10_previous": "رجوع",
+  "sp5_intention_self_male": "النية: أسعى سعي عمرة مفردة عن نفسي قربةً إلى الله",
+  "sp5_intention_self_female": "النية: أسعى سعي عمرة مفردة عن نفسي قربةً إلى الله",
+  "sp5_intention_proxy_male": "النية: أسعى سعي عمرة مفردة نيابة قربةً إلى الله",
+  "sp5_intention_proxy_female": "النية: أسعى سعي عمرة مفردة نيابة قربةً إلى الله"
 }

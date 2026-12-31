@@ -27,5 +27,11 @@
   "halq_intention_self": "",
   "halq_intention_proxy": "",
   "taqsir_intention_self": "",
-  "taqsir_intention_proxy": ""
+  "taqsir_intention_proxy": "",
+  "taqsir_intention_self_male": "",
+  "taqsir_intention_self_female": "",
+  "taqsir_intention_proxy_male": "",
+  "taqsir_intention_proxy_female": "",
+  "halq_intention_self_male": "",
+  "halq_intention_proxy_male": ""
 }
