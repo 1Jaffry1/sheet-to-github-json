@@ -302,5 +302,9 @@
   "tmain_p19_optional_q_ground_male": "سأطوف في الطابق الأرضي (السفلي)",
   "tmain_p19_optional_q_ground_female": "سأطوف في الطابق الأرضي (السفلي)",
   "tmain_p19_optional_cannot": "لا يمكنك الطواف باستخدام كرسيّ متحرّك",
-  "tmain_p19_previous": "السابق"
+  "tmain_p19_previous": "السابق",
+  "tmain_p5_intention_text_self_male": "میں اپنے عمرہ مفردہ کا طواف کرتا ہوں، قربةً الی اللہ",
+  "tmain_p5_intention_text_self_female": "میں اپنے عمرہ مفردہ کا طواف کرتی ہوں، قربةً الی اللہ",
+  "tmain_p5_intention_text_proxy_male": "میں نیابتی عمرہ مفردہ کا طواف کرتا ہوں، قربةً الی اللہ",
+  "tmain_p5_intention_text_proxy_female": "میں نیابتی عمرہ مفردہ کا طواف کرتی ہوں، قربةً الی اللہ"
 }

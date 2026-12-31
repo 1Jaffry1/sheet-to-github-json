@@ -302,5 +302,9 @@
   "tmain_p19_optional_q_ground_male": "I will perform tawaf on the ground floor (lower level)",
   "tmain_p19_optional_q_ground_female": "I will perform tawaf on the ground floor (lower level)",
   "tmain_p19_optional_cannot": "You cannot perform tawaf in a wheelchair",
-  "tmain_p19_previous": "Previous"
+  "tmain_p19_previous": "Previous",
+  "tmain_p5_intention_text_self_male": "من طواف عمره مفرده خودم را انجام می‌دهم، قربةً الی‌الله",
+  "tmain_p5_intention_text_self_female": "من طواف عمره مفرده خودم را انجام می‌دهم، قربةً الی‌الله",
+  "tmain_p5_intention_text_proxy_male": "من طواف عمره مفرده نیابتی را انجام می‌دهم، قربةً الی‌الله",
+  "tmain_p5_intention_text_proxy_female": "من طواف عمره مفرده نیابتی را انجام می‌دهم، قربةً الی‌الله"
 }

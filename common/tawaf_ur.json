@@ -302,5 +302,9 @@
   "tmain_p19_optional_q_ground_male": "میں گراؤنڈ فلور (نچلی منزل) پر طواف کروں گا",
   "tmain_p19_optional_q_ground_female": "میں گراؤنڈ فلور (نچلی منزل) پر طواف کروں گی",
   "tmain_p19_optional_cannot": "آپ ویل چیئر پر طواف نہیں کر سکتے",
-  "tmain_p19_previous": "واپس جائیں"
+  "tmain_p19_previous": "واپس جائیں",
+  "tmain_p5_intention_text_self_male": "أطوف طواف عمرة مفردة عن نفسي قربةً إلى الله",
+  "tmain_p5_intention_text_self_female": "أطوف طواف عمرة مفردة عن نفسي قربةً إلى الله",
+  "tmain_p5_intention_text_proxy_male": "أطوف طواف عمرة مفردة نيابة قربةً إلى الله",
+  "tmain_p5_intention_text_proxy_female": "أطوف طواف عمرة مفردة نيابة قربةً إلى الله"
 }

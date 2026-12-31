@@ -302,5 +302,9 @@
   "tmain_p19_optional_q_ground_male": "در طبقه‌ی هم‌کف (پایین) طواف خواهم کرد:",
   "tmain_p19_optional_q_ground_female": "در طبقه‌ی هم‌کف (پایین) طواف خواهم کرد:",
   "tmain_p19_optional_cannot": "شما نمی‌توانید با ویلچر طواف کنید",
-  "tmain_p19_previous": "قبلی"
+  "tmain_p19_previous": "قبلی",
+  "tmain_p5_intention_text_self_male": "I perform tawaf of my own Umrah Mufradah, seeking nearness to Allah",
+  "tmain_p5_intention_text_self_female": "I perform tawaf of my own Umrah Mufradah, seeking nearness to Allah",
+  "tmain_p5_intention_text_proxy_male": "I perform tawaf of Umrah Mufradah as a proxy, seeking nearness to Allah",
+  "tmain_p5_intention_text_proxy_female": "I perform tawaf of Umrah Mufradah as a proxy, seeking nearness to Allah"
 }
